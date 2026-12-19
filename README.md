@@ -10,6 +10,9 @@
   <a href="https://github.com/muhzahjr07?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-24_Public-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="Repositories">
   </a>
+  <a href="https://www.linkedin.com/in/muhzahjr/">
+    <img src="https://img.shields.io/badge/LinkedIn-muhzahjr-0A66C2?style=flat-square&labelColor=0F172A" alt="LinkedIn">
+  </a>
   <a href="https://www.youtube.com/@risktechnologies">
     <img src="https://img.shields.io/badge/YouTube-Risk_Technologies-0F172A?style=flat-square&logo=youtube&logoColor=FF4444" alt="YouTube">
   </a>
@@ -154,5 +157,6 @@ Systems-minded engineer and builder based in **Colombo, Sri Lanka**, designing a
 If you're working on enterprise software, Android/desktop tooling, IT infrastructure, or automation pipelines—feel free to reach out.
 
 - **GitHub:** [github.com/muhzahjr07](https://github.com/muhzahjr07)
+- **LinkedIn:** [linkedin.com/in/muhzahjr](https://www.linkedin.com/in/muhzahjr/)
 - **YouTube (Risk Technologies):** [@risktechnologies](https://www.youtube.com/@risktechnologies)
 - **Email:** [frm.zaharan.jr@gmail.com](mailto:frm.zaharan.jr@gmail.com)
