@@ -7,8 +7,11 @@
 </div>
 
 <p align="center">
+  <a href="https://muhammad-zaharan-portfolio.onrender.com">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-0284C7?style=flat-square&labelColor=0F172A&logo=render&logoColor=38BDF8" alt="Personal Website">
+  </a>
   <a href="https://github.com/muhzahjr07?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-24_Public-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="Repositories">
+    <img src="https://img.shields.io/badge/Repositories-25_Public-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="Repositories">
   </a>
   <a href="https://www.linkedin.com/in/muhzahjr/">
     <img src="https://img.shields.io/badge/LinkedIn-muhzahjr-0A66C2?style=flat-square&labelColor=0F172A" alt="LinkedIn">
@@ -19,7 +22,6 @@
   <a href="mailto:frm.zaharan.jr@gmail.com">
     <img src="https://img.shields.io/badge/Email-frm.zaharan.jr%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=34D399" alt="Email">
   </a>
-  <img src="https://img.shields.io/badge/Colombo-Sri_Lanka-0F172A?style=flat-square&logo=googlemaps&logoColor=A78BFA" alt="Colombo, Sri Lanka">
 </p>
 
 <br/>
@@ -156,6 +158,7 @@ Systems-minded engineer and builder based in **Colombo, Sri Lanka**, designing a
 
 If you're working on enterprise software, Android/desktop tooling, IT infrastructure, or automation pipelines—feel free to reach out.
 
+- **Portfolio Website:** [muhammad-zaharan-portfolio.onrender.com](https://muhammad-zaharan-portfolio.onrender.com)
 - **GitHub:** [github.com/muhzahjr07](https://github.com/muhzahjr07)
 - **LinkedIn:** [linkedin.com/in/muhzahjr](https://www.linkedin.com/in/muhzahjr/)
 - **YouTube (Risk Technologies):** [@risktechnologies](https://www.youtube.com/@risktechnologies)
