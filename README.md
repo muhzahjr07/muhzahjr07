@@ -161,6 +161,7 @@ If you're working on enterprise software, Android/desktop tooling, IT infrastruc
 - **Portfolio Website:** [muhammad-zaharan-portfolio.onrender.com](https://muhammad-zaharan-portfolio.onrender.com)
 - **GitHub:** [github.com/muhzahjr07](https://github.com/muhzahjr07)
 - **LinkedIn:** [linkedin.com/in/muhzahjr](https://www.linkedin.com/in/muhzahjr/)
+- **Google Play (Risk Technologies):** [Risk Technologies Apps](https://play.google.com/store/apps/developer?id=Risk+Technologies)
 - **YouTube (Risk Technologies):** [@risktechnologies](https://www.youtube.com/@risktechnologies)
 - **Email:** [frm.zaharan.jr@gmail.com](mailto:frm.zaharan.jr@gmail.com)
-- **Phone:** [+94 77 887 2129](tel:+94778872129)
+- **Phone / WhatsApp:** [+94 77 887 2129](tel:+94778872129) · [Chat on WhatsApp](https://wa.me/94778872129)
