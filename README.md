@@ -56,8 +56,8 @@ Systems-minded engineer and builder based in **Colombo, Sri Lanka**, designing a
 | Project | Stack | Overview | Links |
 | :--- | :--- | :--- | :--- |
 | **Spillburg Portal** | `JavaScript` `Python` `SQLite` `PWA` | Zero-dependency enterprise hub unifying Operations Tracker, Customer File Register, Digitized Financial Archives & Payroll. | [Repo](https://github.com/muhzahjr07/spillburg_portal) · [Live](https://spillburg-portal.onrender.com) |
-| **SLFBC Portal** | `PHP 8` `MVC` `Tailwind CSS` | Official bilateral trade & investment portal for the **Sri Lanka–France Business Council** under The Ceylon Chamber of Commerce. | [Repo](https://github.com/muhzahjr07/slfbc) · [Live](https://slfbc.lk) |
-| **Spillburg Logistics 1** | `PHP 8.2+` `SQLite / MySQL` | Enterprise multimodal freight forwarding platform, RFQ quotation engine & administrative operations console. | [Repo](https://github.com/muhzahjr07/sp_logistics1) · [Live](https://spillburglogistics1.com) |
+| **SLFBC Portal** | `PHP 8` `MVC` `Tailwind CSS` | Official bilateral trade & investment portal for the **Sri Lanka–France Business Council** under The Ceylon Chamber of Commerce. | [Repo](https://github.com/muhzahjr07/slfbc) · [Live](https://slfbc-portal.onrender.com) |
+| **Spillburg Logistics 1** | `PHP 8.2+` `SQLite / MySQL` | Enterprise multimodal freight forwarding platform, RFQ quotation engine & administrative operations console. | [Repo](https://github.com/muhzahjr07/sp_logistics1) · [Live](https://spillburg-logistics1.onrender.com) |
 | **Smart Solutions Lanka** | `TypeScript` `React` `Gemini API` | IT solutions portal & hardware store with localized inventory, Gemini AI assistance & WhatsApp order integration. | [Repo](https://github.com/muhzahjr07/sslanka) · [Live](https://muhzahjr07.github.io/sslanka/) |
 
 ### Systems, Security & Native Utilities
