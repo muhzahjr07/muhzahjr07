@@ -1,8 +1,8 @@
-<div align="center">
+﻿<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Muhammad Zaharan — ITOps, Systems, Full-Stack & Android Engineer" src="./assets/banner-dark.svg" width="100%">
+    <img alt="Muhammad Zaharan â€” ITOps, Systems, Full-Stack & Android Engineer" src="./assets/banner-dark.svg" width="100%">
   </picture>
 </div>
 
@@ -28,7 +28,7 @@
 
 ## About
 
-Systems-minded engineer and builder based in **Colombo, Sri Lanka**, designing and shipping production software across **Risk Technologies** and **Spillburg Holdings**. I work end-to-end—from IT infrastructure, networking, and low-level system utilities to zero-bloat enterprise web platforms and automated data & media pipelines—turning operational bottlenecks into reliable, cleanly designed products.
+Systems-minded engineer and builder based in **Colombo, Sri Lanka**, designing and shipping production software across **Risk Technologies** and **Spillburg Holdings**. I work end-to-endâ€”from IT infrastructure, networking, and low-level system utilities to zero-bloat enterprise web platforms and automated data & media pipelinesâ€”turning operational bottlenecks into reliable, cleanly designed products.
 
 <table>
   <tr>
@@ -55,28 +55,28 @@ Systems-minded engineer and builder based in **Colombo, Sri Lanka**, designing a
 
 | Project | Stack | Overview | Links |
 | :--- | :--- | :--- | :--- |
-| **Spillburg Portal** | `JavaScript` `Python` `SQLite` `PWA` | Zero-dependency enterprise hub unifying Operations Tracker, Customer File Register, Digitized Financial Archives & Payroll. | [Repo](https://github.com/muhzahjr07/spillburg_portal) · [Live](https://spillburg-portal.onrender.com) |
-| **SLFBC Portal** | `PHP 8` `MVC` `Tailwind CSS` | Official bilateral trade & investment portal for the **Sri Lanka–France Business Council** under The Ceylon Chamber of Commerce. | [Repo](https://github.com/muhzahjr07/slfbc) · [Live](https://slfbc-portal.onrender.com) |
-| **Spillburg Logistics 1** | `PHP 8.2+` `SQLite / MySQL` | Enterprise multimodal freight forwarding platform, RFQ quotation engine & administrative operations console. | [Repo](https://github.com/muhzahjr07/sp_logistics1) · [Live](https://spillburg-logistics1.onrender.com) |
-| **Smart Solutions Lanka** | `TypeScript` `React` `Gemini API` | IT solutions portal & hardware store with localized inventory, Gemini AI assistance & WhatsApp order integration. | [Repo](https://github.com/muhzahjr07/sslanka) · [Live](https://muhzahjr07.github.io/sslanka/) |
+| **Spillburg Portal** | `JavaScript` `Python` `SQLite` `PWA` | Zero-dependency enterprise hub unifying Operations Tracker, Customer File Register, Digitized Financial Archives & Payroll. | [Repo](https://github.com/muhzahjr07/spillburg_portal) Â· [Live](https://spillburg-portal.onrender.com) |
+| **SLFBC Portal** | `PHP 8` `MVC` `Tailwind CSS` | Official bilateral trade & investment portal for the **Sri Lankaâ€“France Business Council** under The Ceylon Chamber of Commerce. | [Repo](https://github.com/muhzahjr07/slfbc) Â· [Live](https://slfbc-portal.onrender.com) |
+| **Spillburg Logistics 1** | `PHP 8.2+` `SQLite / MySQL` | Enterprise multimodal freight forwarding platform, RFQ quotation engine & administrative operations console. | [Repo](https://github.com/muhzahjr07/sp_logistics1) Â· [Live](https://spillburg-logistics1.onrender.com) |
+| **Smart Solutions Lanka** | `TypeScript` `React` `Gemini API` | IT solutions portal & hardware store with localized inventory, Gemini AI assistance & WhatsApp order integration. | [Repo](https://github.com/muhzahjr07/sslanka) Â· [Live](https://muhzahjr07.github.io/sslanka/) |
 
 ### Systems, Security & Native Utilities
 
 | Project | Stack | Overview | Links |
 | :--- | :--- | :--- | :--- |
-| **RiskGuard (`adultcontrol`)** | `Rust` `Flutter` `DNS / Ext` | Cross-platform content filter with time-based app/site usage controls, uninstall protection & anti-bypass 24h-wait Admin Mode. | [Repo](https://github.com/muhzahjr07/adultcontrol) · [Site](https://muhzahjr07.github.io/adultcontrol/) |
-| **NetworkOverlap** | `Python` `PySide6` `Windows` | Always-on-top desktop telemetry HUD showing real-time throughput, dual sparklines, ICMP ping, Wi-Fi signal & adapter stats. | [Repo](https://github.com/muhzahjr07/networkoverlap) · [Site](https://muhzahjr07.github.io/networkoverlap/) |
-| **Calling Bell** | `Kotlin` `Jetpack Compose` `UDP / FCM` | Native multi-device local Wi-Fi UDP & Firebase Cloud Messaging ringing app with network discovery & delivery confirmations. | [Repo](https://github.com/muhzahjr07/calling_bell) · [Releases](https://github.com/muhzahjr07/calling_bell/releases) |
-| **Volume Buttons Mapper** | `Kotlin` `Android Accessibility` | Remaps physical volume keys (single, double, long press & screen-off) to custom system toggles, media controls & shortcuts. | [Repo](https://github.com/muhzahjr07/VolumeButtonsMapper) · [Releases](https://github.com/muhzahjr07/VolumeButtonsMapper/releases) |
+| **RiskGuard (`adultcontrol`)** | `Rust` `Flutter` `DNS / Ext` | Cross-platform content filter with time-based app/site usage controls, uninstall protection & anti-bypass 24h-wait Admin Mode. | [Repo](https://github.com/muhzahjr07/adultcontrol) Â· [Site](https://muhzahjr07.github.io/adultcontrol/) |
+| **NetworkOverlap** | `Python` `PySide6` `Windows` | Always-on-top desktop telemetry HUD showing real-time throughput, dual sparklines, ICMP ping, Wi-Fi signal & adapter stats. | [Repo](https://github.com/muhzahjr07/networkoverlap) Â· [Site](https://muhzahjr07.github.io/networkoverlap/) |
+| **Calling Bell** | `Kotlin` `Jetpack Compose` `UDP / FCM` | Native multi-device local Wi-Fi UDP & Firebase Cloud Messaging ringing app with network discovery & delivery confirmations. | [Repo](https://github.com/muhzahjr07/calling_bell) Â· [Releases](https://github.com/muhzahjr07/calling_bell/releases) |
+| **Volume Buttons Mapper** | `Kotlin` `Android Accessibility` | Remaps physical volume keys (single, double, long press & screen-off) to custom system toggles, media controls & shortcuts. | [Repo](https://github.com/muhzahjr07/VolumeButtonsMapper) Â· [Releases](https://github.com/muhzahjr07/VolumeButtonsMapper/releases) |
 
 ### Data, Geospatial, LegalTech & Creative Automation
 
 | Project | Stack | Overview | Links |
 | :--- | :--- | :--- | :--- |
-| **Sentinel-2 Exploration Toolkit** | `Python` `Copernicus` `Remote Sensing` | Multi-sensor satellite spectral mineral indices, placer gravel modeling & high-resolution survey viewers for Sri Lanka. | [Repo](https://github.com/muhzahjr07/sentinel-2) · [Live](https://muhzahjr07.github.io/sentinel-2/) |
-| **Corporate Indemnity Engine** | `Python` `Direct-OOXML` | High-precision direct-OOXML statutory corporate legal document automation engine for zero-drift DOCX generation. | [Repo](https://github.com/muhzahjr07/indemnity_form) · [Live](https://muhzahjr07.github.io/indemnity_form/) |
-| **Digitized OCR Audit** | `OCR` `Data Analytics` `Web` | Bilingual civic waste-management, recycling & compost production analytics dashboard for Attanagalla Pradeshiya Sabha (2022–2026). | [Repo](https://github.com/muhzahjr07/digitized_ocr_audit) · [Live](https://muhzahjr07.github.io/digitized_ocr_audit/) |
-| **Kinetic Typography Engine** | `Python` `Pillow` `FFmpeg` | Parametric 9:16 multi-language motion graphics & vertical reel generation pipeline engineered for Spillburg Holdings. | [Repo](https://github.com/muhzahjr07/typography_ad) · [Site](https://www.spillburg.com/) |
+| **Sentinel-2 Exploration Toolkit** | `Python` `Copernicus` `Remote Sensing` | Multi-sensor satellite spectral mineral indices, placer gravel modeling & high-resolution survey viewers for Sri Lanka. | [Repo](https://github.com/muhzahjr07/sentinel-2) Â· [Live](https://muhzahjr07.github.io/sentinel-2/) |
+| **Corporate Indemnity Engine** | `Python` `Direct-OOXML` | High-precision direct-OOXML statutory corporate legal document automation engine for zero-drift DOCX generation. | [Repo](https://github.com/muhzahjr07/indemnity_form) Â· [Live](https://muhzahjr07.github.io/indemnity_form/) |
+| **Digitized OCR Audit** | `OCR` `Data Analytics` `Web` | Bilingual civic waste-management, recycling & compost production analytics dashboard for Attanagalla Pradeshiya Sabha (2022â€“2026). | [Repo](https://github.com/muhzahjr07/digitized_ocr_audit) Â· [Live](https://muhzahjr07.github.io/digitized_ocr_audit/) |
+| **Kinetic Typography Engine** | `Python` `Pillow` `FFmpeg` | Parametric 9:16 multi-language motion graphics & vertical reel generation pipeline engineered for Spillburg Holdings. | [Repo](https://github.com/muhzahjr07/typography_ad) Â· [Site](https://www.spillburg.com/) |
 
 <details>
 <summary><strong>More Projects &amp; Full-Stack Builds (6)</strong></summary>
@@ -84,12 +84,12 @@ Systems-minded engineer and builder based in **Colombo, Sri Lanka**, designing a
 
 | Project | Stack | Overview | Links |
 | :--- | :--- | :--- | :--- |
-| **JobSphere** | `React` `Vite` `JavaScript` | Interactive AI-powered career assistant MVP featuring CRM tracking, interview coaching & career autopilot simulators. | [Repo](https://github.com/muhzahjr07/JobSphere) · [Live](https://muhzahjr07.github.io/JobSphere/) |
-| **LPL Auction System** | `Flutter` `Node.js` `Socket.io` | Real-time Lanka Premier League player auction system with live bidding, team rosters & auctioneer controls. | [Repo](https://github.com/muhzahjr07/lpl_auction_system) · [Releases](https://github.com/muhzahjr07/lpl_auction_system/releases) |
-| **Spillburg Executive Hub & Profiles** | `JavaScript` `HTML2PDF` `Figma` | Executive digital group directory, QR/vCard system, pitch decks & 300 DPI print publications for Spillburg Group. | [Hub](https://github.com/muhzahjr07/spillburg_links) · [Profiles](https://github.com/muhzahjr07/spillburg_profiles) |
-| **Cozy Comfort Supply Chain** | `ASP.NET Core` `React` `SOC` | Service-Oriented Computing multi-tier supply chain & distributed inventory platform. | [Repo](https://github.com/muhzahjr07/cozy_comfort_v2) · [Live](https://muhzahjr07.github.io/cozy_comfort_v2/) |
-| **Gadget Hub** | `C# .NET Web API` `React` `TypeScript` | Full-stack electronics e-commerce storefront backed by a secure ASP.NET Core Web API. | [Repo](https://github.com/muhzahjr07/gadget_hub) · [Live](https://muhzahjr07.github.io/gadget_hub/) |
-| **Luxe Vista Resort & FitZone** | `Java Android` `PHP` `RBAC` | Native Material Design hotel & resort booking app alongside a role-based gym management web application. | [Luxe Vista](https://github.com/muhzahjr07/luxe_vista_resort) · [FitZone](https://github.com/muhzahjr07/fitzone_fitness) |
+| **JobSphere** | `React` `Vite` `JavaScript` | Interactive AI-powered career assistant MVP featuring CRM tracking, interview coaching & career autopilot simulators. | [Repo](https://github.com/muhzahjr07/JobSphere) Â· [Live](https://muhzahjr07.github.io/JobSphere/) |
+| **LPL Auction System** | `Flutter` `Node.js` `Socket.io` | Real-time Lanka Premier League player auction system with live bidding, team rosters & auctioneer controls. | [Repo](https://github.com/muhzahjr07/lpl_auction_system) Â· [Releases](https://github.com/muhzahjr07/lpl_auction_system/releases) |
+| **Spillburg Executive Hub & Profiles** | `JavaScript` `HTML2PDF` `Figma` | Executive digital group directory, QR/vCard system, pitch decks & 300 DPI print publications for Spillburg Group. | [Hub](https://github.com/muhzahjr07/spillburg_links) Â· [Profiles](https://github.com/muhzahjr07/spillburg_profiles) |
+| **Cozy Comfort Supply Chain** | `ASP.NET Core` `React` `SOC` | Service-Oriented Computing multi-tier supply chain & distributed inventory platform. | [Repo](https://github.com/muhzahjr07/cozy_comfort_v2) Â· [Live](https://muhzahjr07.github.io/cozy_comfort_v2/) |
+| **Gadget Hub** | `C# .NET Web API` `React` `TypeScript` | Full-stack electronics e-commerce storefront backed by a secure ASP.NET Core Web API. | [Repo](https://github.com/muhzahjr07/gadget_hub) Â· [Live](https://muhzahjr07.github.io/gadget_hub/) |
+| **Luxe Vista Resort & FitZone** | `Java Android` `PHP` `RBAC` | Native Material Design hotel & resort booking app alongside a role-based gym management web application. | [Luxe Vista](https://github.com/muhzahjr07/luxe_vista_resort) Â· [FitZone](https://github.com/muhzahjr07/fitzone_fitness) |
 
 </details>
 
@@ -156,7 +156,7 @@ Systems-minded engineer and builder based in **Colombo, Sri Lanka**, designing a
 
 ## Connect
 
-If you're working on enterprise software, Android/desktop tooling, IT infrastructure, or automation pipelines—feel free to reach out.
+If you're working on enterprise software, Android/desktop tooling, IT infrastructure, or automation pipelinesâ€”feel free to reach out.
 
 - **Portfolio Website:** [muhammad-zaharan-portfolio.onrender.com](https://muhammad-zaharan-portfolio.onrender.com)
 - **GitHub:** [github.com/muhzahjr07](https://github.com/muhzahjr07)
@@ -164,4 +164,4 @@ If you're working on enterprise software, Android/desktop tooling, IT infrastruc
 - **Google Play (Risk Technologies):** [Risk Technologies Apps](https://play.google.com/store/apps/developer?id=Risk+Technologies)
 - **YouTube (Risk Technologies):** [@risktechnologies](https://www.youtube.com/@risktechnologies)
 - **Email:** [frm.zaharan.jr@gmail.com](mailto:frm.zaharan.jr@gmail.com)
-- **Phone / WhatsApp:** [+94 77 887 2129](tel:+94778872129) · [Chat on WhatsApp](https://wa.me/94778872129)
+- **Phone / WhatsApp:** [+94 77 887 2129](tel:+94778872129) Â· [Chat on WhatsApp](https://wa.me/94778872129)
